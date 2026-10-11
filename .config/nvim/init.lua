@@ -391,6 +391,8 @@ require('lazy').setup({
         },
         marksman = {},
         bashls = {},
+        astro = {},
+        kotlin_lsp = {},
       }
 
       for server_name, _ in pairs(servers) do
@@ -738,6 +740,8 @@ require('lazy').setup({
         'nix',
         'gitcommit',
         'fish',
+        'astro',
+        'kotlin',
       }
       require('nvim-treesitter').install(ensure_installed)
       vim.api.nvim_create_autocmd('FileType', {
