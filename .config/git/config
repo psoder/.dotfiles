@@ -10,6 +10,16 @@
 [user]
 	name = Pontus Söderlund
 	email = 52171526+psoder@users.noreply.github.com
+	signingkey = ~/.ssh/id_ed25519_signing
+
+[gpg]
+	format = ssh
+
+[gpg "ssh"]
+	allowedSignersFile = /home/pontus/.config/git/allowed_signers
+
+[commit]
+	gpgsign = true
 
 [help]
 	autocorrect = 13
