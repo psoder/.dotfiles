@@ -393,6 +393,7 @@ require('lazy').setup({
         bashls = {},
         astro = {},
         kotlin_lsp = {},
+        tsc = {},
       }
 
       for server_name, _ in pairs(servers) do
